@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jangaom80-blip.github.io/cheonmyeongdang/sitemap.xml
